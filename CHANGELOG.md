@@ -1,5 +1,11 @@
 # Changelog
 
+### 0.3.4 (2026-12-30)
+
+#### Documentation
+
+- readme: rename to README.md and fix the heading levels (9b84513)
+
 ### 0.3.3 (2026-11-02)
 
 #### Continuous Integration
@@ -98,4 +104,3 @@
 
 - First version of portal block. (a8f5f28)
 - Initial Commit (77bc278)
-
